@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fortnite Boost: תוכנה חינמית בעברית למדידת FPS ולהגדרות ב-Fortnite</title>
+<meta name="description" content="תוכנה חינמית בעברית ל-Windows שמראה כמה FPS באמת היה לך ב-Fortnite, מכוונת את הגדרות המשחק ו-Windows, ומגבה כל שינוי.">
+<!-- Google Search Console: paste the verification <meta> tag you get on the next line -->
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="Fortnite Boost: כמה FPS באמת יש לך?">
+<meta property="og:description" content="תוכנה חינמית בעברית ל-Windows. מודדת, מכוונת ומגבה.">
+<meta name="theme-color" content="#3A1078">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233A1078'/%3E%3Cpath d='M19 3 7 18h8l-2 11 12-16h-8z' fill='%23FFD92B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Fortnite Boost","operatingSystem":"Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"he","softwareVersion":"2.5","description":"תוכנה חינמית בעברית שמודדת FPS ב-Fortnite ומכוונת את הגדרות המשחק ו-Windows.","offers":{"@type":"Offer","price":"0","priceCurrency":"ILS"}}
+</script>
+<style>
+:root{--violet:#3A1078;--deep:#230852;--plum:#7A1FA0;--bolt:#FFD92B;--ice:#8BE9FF;--paper:#F4EEFF;--ink:#1E0A40}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--violet);color:var(--paper);font:400 1.125rem/1.65 Assistant,"Segoe UI",Arial,sans-serif}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+h1,h2{font-family:Karantina,Assistant,Arial,sans-serif;font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(3.6rem,11vw,8rem);line-height:.86;max-width:9em}
+h2{font-size:clamp(2.6rem,6vw,4rem);line-height:.95}
+h3{font-size:1.25rem;font-weight:700;margin:0}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--ice);outline-offset:4px}
+bdi{unicode-bidi:isolate}
+
+.hero{padding:clamp(2.5rem,7vw,5rem) 0 0}
+.hero p{font-size:1.3rem;margin-top:1.6rem;max-width:44ch}
+.get{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:center;margin-top:2rem}
+.btn{display:inline-block;background:var(--bolt);color:var(--ink);font-weight:700;font-size:1.3rem;text-decoration:none;padding:.8rem 1.9rem;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}
+.btn:hover{background:#FFE873}
+.btn:focus-visible{outline-offset:-6px;outline-color:var(--ink)}
+.get small{font-size:1rem;color:#D9C9FF}
+
+/* each bar is one real match: from its heaviest moments to its lightest */
+.runs{margin:clamp(2.5rem,6vw,4.5rem) 0 0;padding:2rem 0 2.5rem;background:var(--deep)}
+.runs figcaption{max-width:68ch;margin-bottom:1.5rem}
+.runs ol{list-style:none;margin:0;padding:0;direction:ltr}
+.runs li{display:grid;grid-template-columns:1fr 7.5rem;gap:1rem;align-items:center}
+.runs li span{direction:rtl;font-size:1rem;white-space:nowrap}
+.track{position:relative;height:1.7rem;border-inline:1px solid #ffffff22;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#ffffff22 calc(25% - 1px) 25%)}
+.track i{position:absolute;inset-block:.35rem;left:calc(var(--a)/4*1%);width:calc((var(--b) - var(--a))/4*1%);background:var(--ice)}
+.track b{position:absolute;inset-block:0;left:calc(var(--m)/4*1%);width:4px;background:var(--bolt)}
+.scale{display:flex;justify-content:space-between;direction:ltr;margin-inline:0 8.5rem;margin-top:.4rem;font-size:.95rem;color:#D9C9FF}
+.scale span{width:0;display:flex;justify-content:center}
+
+.light{background:var(--paper);color:var(--ink)}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.does{display:grid;grid-template-columns:repeat(2,1fr);gap:2.2rem 4rem;margin-top:2.5rem}
+.does p{margin-top:.35rem}
+.shot{display:grid;grid-template-columns:5fr 7fr;gap:3.5rem;align-items:center}
+.shot img{width:100%;height:auto;display:block}
+.shot p{margin-top:1.2rem}
+.limits{background:var(--bolt);color:var(--ink)}
+.limits ul{margin:1.8rem 0 0;padding:0 1.2rem 0 0;max-width:62ch}
+.limits li+li{margin-top:.6rem}
+.steps{margin:2rem 0 0;padding:0 1.4rem 0 0;max-width:62ch}
+.steps li{padding-inline-start:.4rem}
+.steps li+li{margin-top:1rem}
+.steps li::marker{font-weight:700;color:var(--plum)}
+details{border-top:2px solid #1e0a4030;padding:1rem 0;max-width:46rem}
+summary{font-weight:700;font-size:1.2rem;cursor:pointer}
+details p{margin-top:.6rem}
+.faq{margin-top:2rem}
+footer{background:var(--deep);padding:2.5rem 0;font-size:1rem;color:#D9C9FF}
+@media(max-width:760px){.does,.shot{grid-template-columns:1fr}.runs li{grid-template-columns:1fr 6.2rem}.scale{margin-right:7.2rem}.runs li span{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>כמה FPS באמת יש לך ב-Fortnite?</h1>
+    <p>Fortnite Boost היא תוכנה חינמית בעברית ל-Windows. היא מודדת כל משחק, מכוונת את ההגדרות, ומאפשרת לבטל כל שינוי.</p>
+    <div class="get"><a class="btn" href="FortniteBoost.zip" download>הורד את Fortnite Boost</a><small>גרסה 2.5, בלי התקנה ובלי הרשמה</small></div>
+  </div>
+  <figure class="runs">
+    <div class="wrap">
+      <figcaption>שישה משחקים אמיתיים ממחשב אחד, כפי שהתוכנה מדדה אותם. הפס מראה את הטווח מהרגעים הכבדים לקלים, והקו הצהוב הוא הממוצע. התוצאות אצלך יהיו שונות.</figcaption>
+      <ol id="runs"></ol>
+      <div class="scale" aria-hidden="true"><span>0</span><span>100</span><span>200</span><span>300</span><span>400</span></div>
+    </div>
+  </figure>
+</header>
+
+<main>
+<section class="light"><div class="wrap">
+  <h2>מה התוכנה עושה</h2>
+  <div class="does">
+    <div><h3>מודדת כל משחק</h3><p>קוראת את מונה הפריימים מהלוגים של Fortnite ומציגה ממוצע, רגעים כבדים, ואם ה-FPS היה נעול על מספר קבוע.</p></div>
+    <div><h3>מכוונת את Windows</h3><p>בודקת הגדרות שמפריעות למשחק, כמו הקלטה ברקע והאצת עכבר. אתה מסמן מה לשנות.</p></div>
+    <div><h3>מראה חום ועומס</h3><p>גרף חי של המעבד וכרטיס המסך, שעוזר להבין מי מהם מגביל אותך. נתוני כרטיס המסך זמינים בכרטיסי NVIDIA.</p></div>
+    <div><h3>סוגרת תוכנות רקע</h3><p>מציגה מה פתוח וכמה זיכרון הוא תופס. היא סוגרת רק מה שסימנת, ובצורה רגילה.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap shot">
+  <div><h2>כל הגדרות המשחק במקום אחד</h2><p>רזולוציה, מרחק ראייה, צללים, Reflex, הגבלת FPS ועוד. לפני השינוי הראשון התוכנה שומרת גיבוי, וכפתור אחד מחזיר הכול.</p></div>
+  <img src="editor.webp" width="878" height="690" alt="עמוד העריכה המדויקת ב-Fortnite Boost, עם רשימות לבחירת רזולוציה, מצב חלון, טקסטורות, צללים ו-Reflex" loading="lazy">
+</div></section>
+
+<section class="limits"><div class="wrap">
+  <h2>מה היא לא עושה</h2>
+  <ul>
+    <li>היא לא מבטיחה מספר FPS. התוצאה תלויה בעיקר במעבד ובכרטיס המסך שלך.</li>
+    <li>היא לא נוגעת במשחק בזמן שהוא פועל, ולא נותנת יתרון לא הוגן.</li>
+    <li>היא לא מכבה אנטי-וירוס או הגנות של Windows, ולא מבקשת הרשאות מנהל.</li>
+    <li>היא לא שולחת מידע. הכול נשאר במחשב שלך.</li>
+  </ul>
+</div></section>
+
+<section class="light"><div class="wrap">
+  <h2>איך מתחילים</h2>
+  <ol class="steps">
+    <li>הורד את הקובץ, לחץ עליו לחיצה ימנית ובחר "חלץ הכול".</li>
+    <li>פתח את FortniteBoost מהתיקייה שחולצה.</li>
+    <li>לחץ על "קיצור דרך" כדי לפתוח אותה בפעם הבאה משולחן העבודה.</li>
+    <li>שחק משחק אחד, צא מ-Fortnite, ופתח את "מד FPS אמיתי".</li>
+  </ol>
+  <h2 style="margin-top:4.5rem">שאלות נפוצות</h2>
+  <div class="faq">
+    <details><summary>למה Windows מציג אזהרה?</summary><p>הקובץ לא חתום בתעודה בתשלום, ולכן Windows לא מכיר אותו. אפשר לפתוח אותו בפנקס הרשימות ולקרוא את כל הקוד לפני שמפעילים. אם משהו לא נראה לך, אל תפעיל אותו.</p></details>
+    <details><summary>איך מבטלים את השינויים?</summary><p>בעמוד "בוסט" לחץ על "בטל שינויי Windows", ובעמוד "הגדרות משחק" לחץ על "שחזר הגדרות משחק".</p></details>
+    <details><summary>על אילו מחשבים היא עובדת?</summary><p>היא נבדקה על Windows 11. ייתכן שתעבוד גם על Windows 10, אבל זה לא נבדק.</p></details>
+    <details><summary>למה ה-FPS לא עלה?</summary><p>אם ההגדרות כבר היו טובות, אין הרבה מה להרוויח מהן. מדוד בעמוד "חום ועומס" בזמן משחק כדי לראות אם המעבד או כרטיס המסך הם המגבלה.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Fortnite Boost הוא פרויקט עצמאי. הוא לא מוצר רשמי, ואינו קשור ל-Epic Games או מאושר על ידה. Fortnite הוא סימן מסחרי של Epic Games.</p></div></footer>
+<script>
+const runs=[["Creative",293,355,398],["Creative",260,339,403],["Creative",281,321,353],["Creative",164,306,387],["Creative",255,296,321],["Battle Royale",141,223,338]];
+document.getElementById('runs').innerHTML=runs.map(([n,a,m,b])=>`<li><div class="track" role="img" aria-label="${n}: ממוצע ${m}, טווח ${a} עד ${b}"><i style="--a:${a};--b:${b}"></i><b style="--m:${m}"></b></div><span><bdi>${n}</bdi></span></li>`).join('');
+</script>
+</body></html>
