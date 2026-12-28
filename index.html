@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fortnite Boost: תוכנה חינמית בעברית למדידת FPS ולהגדרות ב-Fortnite</title>
+<title>BoltFPS: תוכנה חינמית בעברית למדידת FPS ולהגדרות ב-Fortnite</title>
 <meta name="description" content="תוכנה חינמית בעברית ל-Windows שמראה כמה FPS באמת היה לך ב-Fortnite, מכוונת את הגדרות המשחק ו-Windows, ומגבה כל שינוי.">
 <!-- Google Search Console: paste the verification <meta> tag you get on the next line -->
 
@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://boltfps-app.github.io/fortnite-boost/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="Fortnite Boost: כמה FPS באמת יש לך?">
+<meta property="og:title" content="BoltFPS: כמה FPS באמת יש לך?">
 <meta property="og:description" content="תוכנה חינמית בעברית ל-Windows. מודדת, מכוונת ומגבה.">
 <meta name="theme-color" content="#3A1078">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%233A1078'/%3E%3Cpath d='M19 3 7 18h8l-2 11 12-16h-8z' fill='%23FFD92B'/%3E%3C/svg%3E">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Karantina:wght@700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Fortnite Boost","operatingSystem":"Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"he","softwareVersion":"2.5","description":"תוכנה חינמית בעברית שמודדת FPS ב-Fortnite ומכוונת את הגדרות המשחק ו-Windows.","offers":{"@type":"Offer","price":"0","priceCurrency":"ILS"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BoltFPS","operatingSystem":"Windows 11","applicationCategory":"UtilitiesApplication","inLanguage":"he","softwareVersion":"2.6","description":"תוכנה חינמית בעברית שמודדת FPS ב-Fortnite ומכוונת את הגדרות המשחק ו-Windows.","offers":{"@type":"Offer","price":"0","priceCurrency":"ILS"}}
 </script>
 <style>
 :root{--violet:#3A1078;--deep:#230852;--plum:#7A1FA0;--bolt:#FFD92B;--ice:#8BE9FF;--paper:#F4EEFF;--ink:#1E0A40}
@@ -37,7 +37,8 @@ a{color:inherit;text-underline-offset:.2em}
 bdi{unicode-bidi:isolate}
 
 .hero{padding:clamp(2.5rem,7vw,5rem) 0 0}
-.hero p{font-size:1.3rem;margin-top:1.6rem;max-width:44ch}
+.hero .name{font-family:Karantina,Assistant,Arial,sans-serif;font-weight:700;font-size:2.4rem;line-height:1;color:var(--bolt);margin:0 0 1rem}
+.hero h1+p{font-size:1.3rem;margin-top:1.6rem;max-width:44ch}
 .get{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:center;margin-top:2rem}
 .btn{display:inline-block;background:var(--bolt);color:var(--ink);font-weight:700;font-size:1.3rem;text-decoration:none;padding:.8rem 1.9rem;clip-path:polygon(4% 0,100% 0,96% 100%,0 100%)}
 .btn:hover{background:#FFE873}
@@ -84,9 +85,10 @@ footer{background:var(--deep);padding:2.5rem 0;font-size:1rem;color:#D9C9FF}
 <body>
 <header class="hero">
   <div class="wrap">
+    <p class="name">BoltFPS</p>
     <h1>כמה FPS באמת יש לך ב-Fortnite?</h1>
-    <p>Fortnite Boost היא תוכנה חינמית בעברית ל-Windows. היא מודדת כל משחק, מכוונת את ההגדרות, ומאפשרת לבטל כל שינוי.</p>
-    <div class="get"><a class="btn" href="FortniteBoost.zip" download>הורד את Fortnite Boost</a><small>גרסה 2.5, בלי התקנה ובלי הרשמה</small></div>
+    <p>BoltFPS היא תוכנה חינמית בעברית ל-Windows. היא מודדת כל משחק, מכוונת את ההגדרות, ומאפשרת לבטל כל שינוי.</p>
+    <div class="get"><a class="btn" href="BoltFPS.zip" download>הורד את BoltFPS</a><small>גרסה 2.6, בלי התקנה ובלי הרשמה</small></div>
   </div>
   <figure class="runs">
     <div class="wrap">
@@ -110,7 +112,7 @@ footer{background:var(--deep);padding:2.5rem 0;font-size:1rem;color:#D9C9FF}
 
 <section><div class="wrap shot">
   <div><h2>כל הגדרות המשחק במקום אחד</h2><p>רזולוציה, מרחק ראייה, צללים, Reflex, הגבלת FPS ועוד. לפני השינוי הראשון התוכנה שומרת גיבוי, וכפתור אחד מחזיר הכול.</p></div>
-  <img src="editor.webp" width="878" height="690" alt="עמוד העריכה המדויקת ב-Fortnite Boost, עם רשימות לבחירת רזולוציה, מצב חלון, טקסטורות, צללים ו-Reflex" loading="lazy">
+  <img src="editor.webp" width="878" height="690" alt="עמוד העריכה המדויקת ב-BoltFPS, עם רשימות לבחירת רזולוציה, מצב חלון, טקסטורות, צללים ו-Reflex" loading="lazy">
 </div></section>
 
 <section class="limits"><div class="wrap">
@@ -127,21 +129,21 @@ footer{background:var(--deep);padding:2.5rem 0;font-size:1rem;color:#D9C9FF}
   <h2>איך מתחילים</h2>
   <ol class="steps">
     <li>הורד את הקובץ, לחץ עליו לחיצה ימנית ובחר "חלץ הכול".</li>
-    <li>פתח את FortniteBoost מהתיקייה שחולצה.</li>
+    <li>פתח את BoltFPS מהתיקייה שחולצה.</li>
     <li>לחץ על "קיצור דרך" כדי לפתוח אותה בפעם הבאה משולחן העבודה.</li>
     <li>שחק משחק אחד, צא מ-Fortnite, ופתח את "מד FPS אמיתי".</li>
   </ol>
   <h2 style="margin-top:4.5rem">שאלות נפוצות</h2>
   <div class="faq">
     <details><summary>למה Windows מציג אזהרה?</summary><p>הקובץ לא חתום בתעודה בתשלום, ולכן Windows לא מכיר אותו. אפשר לפתוח אותו בפנקס הרשימות ולקרוא את כל הקוד לפני שמפעילים. אם משהו לא נראה לך, אל תפעיל אותו.</p></details>
-    <details><summary>איך יודעים שזה הקובץ המקורי?</summary><p>הורד רק מהאתר הזה. אפשר גם להשוות את טביעת האצבע של הקובץ (SHA-256). ב-PowerShell, בתיקיית ההורדות, כתוב <code dir="ltr">Get-FileHash FortniteBoost.zip</code> וודא שהתוצאה היא:</p><p><code dir="ltr" class="hash">0E0BFDFD47965A09C405AB5B423014C87B5C42E8444B102489F1D3E125C3BFF8</code></p></details>
+    <details><summary>איך יודעים שזה הקובץ המקורי?</summary><p>הורד רק מהאתר הזה. אפשר גם להשוות את טביעת האצבע של הקובץ (SHA-256). ב-PowerShell, בתיקיית ההורדות, כתוב <code dir="ltr">Get-FileHash BoltFPS.zip</code> וודא שהתוצאה היא:</p><p><code dir="ltr" class="hash">4BD91971D2692F7E26F53A3F77AF19E53E3BA01C63DCF6B7BE73F990D0510AEF</code></p></details>
     <details><summary>איך מבטלים את השינויים?</summary><p>בעמוד "בוסט" לחץ על "בטל שינויי Windows", ובעמוד "הגדרות משחק" לחץ על "שחזר הגדרות משחק".</p></details>
     <details><summary>על אילו מחשבים היא עובדת?</summary><p>היא נבדקה על Windows 11. ייתכן שתעבוד גם על Windows 10, אבל זה לא נבדק.</p></details>
     <details><summary>למה ה-FPS לא עלה?</summary><p>אם ההגדרות כבר היו טובות, אין הרבה מה להרוויח מהן. מדוד בעמוד "חום ועומס" בזמן משחק כדי לראות אם המעבד או כרטיס המסך הם המגבלה.</p></details>
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Fortnite Boost הוא פרויקט עצמאי. הוא לא מוצר רשמי, ואינו קשור ל-Epic Games או מאושר על ידה. Fortnite הוא סימן מסחרי של Epic Games.</p><p>© 2026 boltfps-app. כל הזכויות שמורות. מותר להוריד ולהשתמש בחינם, ואסור להפיץ גרסה ששונתה או להציג את התוכנה כשלך.</p></div></footer>
+<footer><div class="wrap"><p>BoltFPS הוא פרויקט עצמאי. הוא לא מוצר רשמי, ואינו קשור ל-Epic Games או מאושר על ידה. Fortnite הוא סימן מסחרי של Epic Games.</p><p>© 2026 boltfps-app. כל הזכויות שמורות. מותר להוריד ולהשתמש בחינם, ואסור להפיץ גרסה ששונתה או להציג את התוכנה כשלך.</p></div></footer>
 <script>
 const runs=[["Creative",293,355,398],["Creative",260,339,403],["Creative",281,321,353],["Creative",164,306,387],["Creative",255,296,321],["Battle Royale",141,223,338]];
 document.getElementById('runs').innerHTML=runs.map(([n,a,m,b])=>`<li><div class="track" role="img" aria-label="${n}: ממוצע ${m}, טווח ${a} עד ${b}"><i style="--a:${a};--b:${b}"></i><b style="--m:${m}"></b></div><span><bdi>${n}</bdi></span></li>`).join('');
