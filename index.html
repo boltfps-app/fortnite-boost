@@ -73,6 +73,8 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 details{border-top:2px solid #1e0a4030;padding:1rem 0;max-width:46rem}
 summary{font-weight:700;font-size:1.2rem;cursor:pointer}
 details p{margin-top:.6rem}
+code{font-size:.95em;overflow-wrap:anywhere}
+footer p+p{margin-top:.6rem}
 .faq{margin-top:2rem}
 footer{background:var(--deep);padding:2.5rem 0;font-size:1rem;color:#D9C9FF}
 @media(max-width:760px){.does,.shot{grid-template-columns:1fr}.runs li{grid-template-columns:1fr 6.2rem}.scale{margin-right:7.2rem}.runs li span{font-size:.9rem}}
@@ -132,13 +134,14 @@ footer{background:var(--deep);padding:2.5rem 0;font-size:1rem;color:#D9C9FF}
   <h2 style="margin-top:4.5rem">שאלות נפוצות</h2>
   <div class="faq">
     <details><summary>למה Windows מציג אזהרה?</summary><p>הקובץ לא חתום בתעודה בתשלום, ולכן Windows לא מכיר אותו. אפשר לפתוח אותו בפנקס הרשימות ולקרוא את כל הקוד לפני שמפעילים. אם משהו לא נראה לך, אל תפעיל אותו.</p></details>
+    <details><summary>איך יודעים שזה הקובץ המקורי?</summary><p>הורד רק מהאתר הזה. אפשר גם להשוות את טביעת האצבע של הקובץ (SHA-256). ב-PowerShell, בתיקיית ההורדות, כתוב <code dir="ltr">Get-FileHash FortniteBoost.zip</code> וודא שהתוצאה היא:</p><p><code dir="ltr" class="hash">0E0BFDFD47965A09C405AB5B423014C87B5C42E8444B102489F1D3E125C3BFF8</code></p></details>
     <details><summary>איך מבטלים את השינויים?</summary><p>בעמוד "בוסט" לחץ על "בטל שינויי Windows", ובעמוד "הגדרות משחק" לחץ על "שחזר הגדרות משחק".</p></details>
     <details><summary>על אילו מחשבים היא עובדת?</summary><p>היא נבדקה על Windows 11. ייתכן שתעבוד גם על Windows 10, אבל זה לא נבדק.</p></details>
     <details><summary>למה ה-FPS לא עלה?</summary><p>אם ההגדרות כבר היו טובות, אין הרבה מה להרוויח מהן. מדוד בעמוד "חום ועומס" בזמן משחק כדי לראות אם המעבד או כרטיס המסך הם המגבלה.</p></details>
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><p>Fortnite Boost הוא פרויקט עצמאי. הוא לא מוצר רשמי, ואינו קשור ל-Epic Games או מאושר על ידה. Fortnite הוא סימן מסחרי של Epic Games.</p></div></footer>
+<footer><div class="wrap"><p>Fortnite Boost הוא פרויקט עצמאי. הוא לא מוצר רשמי, ואינו קשור ל-Epic Games או מאושר על ידה. Fortnite הוא סימן מסחרי של Epic Games.</p><p>© 2026 boltfps-app. כל הזכויות שמורות. מותר להוריד ולהשתמש בחינם, ואסור להפיץ גרסה ששונתה או להציג את התוכנה כשלך.</p></div></footer>
 <script>
 const runs=[["Creative",293,355,398],["Creative",260,339,403],["Creative",281,321,353],["Creative",164,306,387],["Creative",255,296,321],["Battle Royale",141,223,338]];
 document.getElementById('runs').innerHTML=runs.map(([n,a,m,b])=>`<li><div class="track" role="img" aria-label="${n}: ממוצע ${m}, טווח ${a} עד ${b}"><i style="--a:${a};--b:${b}"></i><b style="--m:${m}"></b></div><span><bdi>${n}</bdi></span></li>`).join('');
